@@ -2,4 +2,4 @@
 
 👉 Click here to open the main documentation page:
 
-[[PowerShell-Python-Lab]]
+[[PowerShell-Python-Lab Wiki]]
