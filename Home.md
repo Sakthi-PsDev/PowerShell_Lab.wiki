@@ -2,4 +2,4 @@
 
 👉 Click here to open the main documentation page:
 
-➡️ [PowerShell_Lab Wiki](https://github.com/Sakthi-PsDev/PowerShell-Lab/wiki/PowerShell%E2%80%90_%E2%80%90Lab-Wiki)
+➡️ [Go to PowerShell_Lab Documentation](https://github.com/Sakthi-PsDev/PowerShell_Lab/wiki/PowerShell_Lab-Wiki)
