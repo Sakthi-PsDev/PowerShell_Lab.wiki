@@ -2,11 +2,11 @@
 
 Welcome to the repository Wiki.
 
-This repository contains PowerShell and Python scripts created for learning, experimentation, and practical automation. The examples are intended for beginners and intermediate users who want to understand scripting concepts through working code.
+This repository contains PowerShell scripts created for learning, experimentation, and practical automation. The examples are intended for beginners and intermediate users who want to understand scripting concepts through working code.
 
 ## Objectives
 
-- Learn PowerShell and Python scripting fundamentals
+- Learn PowerShell scripting fundamentals
 - Explore automation techniques
 - Practice working with files, folders, and system resources
 - Understand reusable scripting patterns
@@ -21,12 +21,6 @@ Contains PowerShell examples covering:
 - System administration tasks
 - Automation examples
 - Utility scripts
-
-### Python Scripts
-
-Contains Python examples covering:
-
-- Automation
 - API interactions
 - General-purpose utilities
 
@@ -48,11 +42,6 @@ This repository is useful for:
 
 - Windows PowerShell 5.1 or later
 - PowerShell 7+ (recommended)
-
-#### Python
-
-- Python 3.x
-- Basic command-line knowledge
 
 ### Running PowerShell Scripts
 
